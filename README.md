@@ -6,7 +6,7 @@
 
 Visit my personal portfolio to explore my projects, skills, and learn a bit more about my work:
 
-[![Portfolio](https://img.shields.io/badge/Acessar_Portfólio-0a0640?style=for-the-badge&logo=github&logoColor=white)](https://paulinsan.github.io/portfolio-pessoal/)
+[![Portfolio](https://img.shields.io/badge/Access_Portfolio-444444?style=for-the-badge&logo=github&logoColor=white)](https://paulinsan.github.io/portfolio-pessoal/)
 
 ## ✉️ Contact
 
