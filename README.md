@@ -2,6 +2,11 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=c6c6d1&size=35&center=true&vCenter=true&width=1000&lines=Hello,+my+name+is+Paulo+Santos;I'm+20+years+old;I'm+from+São+Paulo,+BR;I'm+Study+Full+Stack+Developer;Be+Welcome!+:%29)](https://git.io/typing-svg)
 
+## 🌐 Portfolio
+
+Acesse meu portfólio pessoal para conhecer meus projetos, habilidades e um pouco mais sobre meu trabalho:
+
+[![Portfolio](https://img.shields.io/badge/Acessar_Portfólio-0a0640?style=for-the-badge&logo=github&logoColor=white)](https://paulinsan.github.io/portfolio-pessoal/)
 
 ## ✉️ Contact
 
